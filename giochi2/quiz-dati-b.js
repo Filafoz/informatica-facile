@@ -109,7 +109,6 @@ Quale pigmento dà il colore verde alle foglie?|La clorofilla|Il carotene|La mel
 Qual è l'unità di misura della frequenza?|L'hertz|Il decibel|Il newton|Il pascal|2
 Quale di queste particelle ha carica elettrica negativa?|L'elettrone|Il protone|Il neutrone|Il fotone|1
 Quanti cromosomi ha, di norma, una cellula della pelle umana?|46|23|48|44|2
-Quanti cuori ha un polpo?|3|1|2|4|2
 In quale parte del corpo si trova l'osso chiamato staffa?|Nell'orecchio|Nel piede|Nella mano|Nel ginocchio|3
 In quale articolazione si trova la rotula?|Nel ginocchio|Nel gomito|Nella spalla|Nella caviglia|1
 Qual è il muscolo principale della respirazione?|Il diaframma|Il bicipite|Il deltoide|Il quadricipite|2
