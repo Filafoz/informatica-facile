@@ -78,6 +78,15 @@ const PAROLE = {
       'strega', 'vampiro', 'costume', 'valigia', 'passaporto', 'crema solare', 'ombrellone', 'sdraio', 'castello di sabbia', 'cartolina', 'souvenir', 'crociera',
       'tenda da campeggio', 'sacco a pelo', 'falò', 'marshmallow', 'grigliata', 'picnic', 'gita in montagna', 'settimana bianca', 'luna di miele', 'viaggio in aereo', 'mappa del tesoro', 'pirata'],
   },
+    vestiti: {
+    nome: 'Vestiti e accessori',
+    parole: ['maglietta', 'camicia', 'felpa', 'maglione', 'canottiera', 'polo', 'giacca', 'cappotto', 'piumino', 'impermeabile',
+      'jeans', 'pantaloni', 'pantaloncini', 'gonna', 'vestito', 'salopette', 'tuta', 'leggings', 'gilet', 'cardigan',
+      'pigiama', 'accappatoio', 'vestaglia', 'mutande', 'reggiseno', 'calzini', 'collant', 'costume da bagno', 'bikini', 'camice',
+      'scarpe da ginnastica', 'stivali', 'sandali', 'ciabatte', 'infradito', 'mocassini', 'ballerine', 'scarponi', 'scarpe col tacco', 'zoccoli',
+      'cappello', 'berretto', 'sciarpa', 'guanti', 'paraorecchie', 'cravatta', 'papillon', 'cintura', 'bretelle', 'foulard',
+      'anello', 'collana', 'braccialetto', 'orecchini', 'spilla', 'cerchietto', 'fermaglio', 'bandana', 'marsupio', 'borsetta'],
+  },
 };
 
 module.exports = { PAROLE };
