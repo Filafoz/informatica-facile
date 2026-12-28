@@ -170,8 +170,6 @@
   });
   socket.on('prof', () => Boss.attiva({ subito: true }));
   // esecuzione pubblica (qualcuno ha scritto 67 in chat): il nome finisce nel vulcano
-  // "enrico papi" in chat: parte il video per tutti
-  socket.on('papi', (d) => { if (window.Esecuzione) Esecuzione.papi({ ...(d || {}), chiuso: () => { if (!(d && d.globale)) socket.emit('papiChiuso'); } }); });
   socket.on('esecuzione', (d) => { if (window.Esecuzione) Esecuzione.avvia({ ...d, sonoIo: d.sonoIo !== undefined ? d.sonoIo : !!(stato && d.posto === stato.mioPosto) }); });
   // giochi in tempo reale: lo stato leggero arriva a ogni tick
   // le scritte sotto i nomi (righe fatte, lunghezza, punti…) seguono il gioco anche tra uno stato completo e l'altro
@@ -845,7 +843,6 @@
     const t = $('#testo-globale').value.trim();
     const nome = ($('#nome').value || mem.get('nome', '')).trim();
     if (!t) return;
-    if (window.Fotocamera && Fotocamera.comando(t)) { $('#testo-globale').value = ''; return; } // !foto resta qui
     if (!nome) { avviso('Scrivi prima il tuo nome nella pagina iniziale'); return; }
     socket.emit('chatGlobale', { testo: t, nome });
     $('#testo-globale').value = '';
@@ -1228,7 +1225,7 @@
     stringiMano();
     const inStudio = stato.giocatori.map((g, i) => (g && g.nascosto && i !== stato.mioPosto ? nomeDi(i) : null)).filter(Boolean);
     $('#pausa-studio').hidden = !stato.inPausa;
-    $('#pausa-studio').textContent = stato.esecuzione ? (stato.esecuzioneTipo === 'papi' ? '🚗 Enrico Papi: il gioco è fermo per tutti' : '🌋 Esecuzione pubblica in corso: il gioco è fermo per tutti')
+    $('#pausa-studio').textContent = stato.esecuzione ? '🌋 Esecuzione pubblica in corso: il gioco è fermo per tutti'
       : stato.inPausa ? `⏸ Partita in pausa: ${inStudio.join(', ') || 'qualcuno'} ha aperto le dispense` : '';
     evidenziaPescate(p);
     const az = T.azioni ? T.azioni(ctx) : '';
@@ -1569,13 +1566,13 @@
   $('#form-chat-sala').addEventListener('submit', (e) => {
     e.preventDefault();
     const t = $('#testo-chat-sala').value.trim();
-    if (t && !(window.Fotocamera && Fotocamera.comando(t))) socket.emit('chat', t); // !foto resta qui
+    if (t) socket.emit('chat', t);
     $('#testo-chat-sala').value = '';
   });
   $('#form-chat').addEventListener('submit', (e) => {
     e.preventDefault();
     const t = $('#testo-chat').value.trim();
-    if (t && !(window.Fotocamera && Fotocamera.comando(t))) socket.emit('chat', t); // !foto resta qui
+    if (t) socket.emit('chat', t);
     $('#testo-chat').value = '';
   });
 })();

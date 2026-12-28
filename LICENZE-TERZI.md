@@ -11,7 +11,6 @@ La licenza MIT **non** vale per il materiale qui sotto, che resta dei suoi autor
 | Frequenze delle parole di wordfreq (Robyn Speer) | `giochi2/paroliere-dati.js`, `giochi2/paroliere-aggiunte.js` | CC BY-SA 4.0 |
 | System Reference Document 5.1 (Wizards of the Coast LLC), usato in Draghi e Segrete | `giochi3/draghi.js`, `giochi3/draghi/` | CC BY 4.0 |
 | Confini dei paesi di Natural Earth (pacchetto world-atlas) | `giochi2/sagome-dati.js` | Pubblico dominio |
-| Foto dei gatti | `public/fotocamera/` | Dei rispettivi autori: non sono coperte dalla licenza MIT |
 
 Le librerie installate con `npm install` hanno ognuna la propria licenza.
 
