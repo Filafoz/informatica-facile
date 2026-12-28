@@ -228,5 +228,30 @@ In quale città si trova il Teatro alla Scala?|Milano|Venezia|Napoli|Torino|1
 In quale città si trova il Teatro La Fenice?|Venezia|Milano|Roma|Parma|1
 Quale strumento suonava Niccolò Paganini?|Il violino|Il pianoforte|Il violoncello|La chitarra|1
 Quante corde ha un violino?|4|5|6|3|1
+Chi ha dipinto "La libertà che guida il popolo"?|Eugène Delacroix|Claude Monet|Paul Cézanne|Edgar Degas|2
+Chi ha dipinto "La ronda di notte"?|Rembrandt|Jan Vermeer|Francisco Goya|Diego Velázquez|2
+Chi ha dipinto "Las Meninas"?|Diego Velázquez|Pablo Picasso|Salvador Dalí|Joan Miró|2
+Chi ha dipinto "Il quarto stato"?|Giuseppe Pellizza da Volpedo|Francesco Hayez|Giovanni Fattori|Giorgio de Chirico|3
+Chi ha dipinto "La zattera della Medusa"?|Théodore Géricault|Eugène Delacroix|Édouard Manet|Paul Gauguin|3
+Chi ha dipinto "I mangiatori di patate"?|Vincent van Gogh|Claude Monet|Pierre-Auguste Renoir|Gustav Klimt|2
+Chi ha scolpito "Il pensatore"?|Auguste Rodin|Antonio Canova|Donatello|Gian Lorenzo Bernini|2
+Chi ha scolpito "Apollo e Dafne" conservato alla Galleria Borghese?|Gian Lorenzo Bernini|Michelangelo|Antonio Canova|Donatello|2
+In quale città si trova il Palazzo dei Diamanti?|Ferrara|Parma|Modena|Mantova|2
+In quale città si trova la Basilica di San Vitale famosa per i mosaici bizantini?|Ravenna|Pisa|Siena|Verona|2
+In quale città spagnola si trova l'Alhambra?|Granada|Siviglia|Madrid|Valencia|2
+In quale città indiana si trova il Taj Mahal?|Agra|Mumbai|Nuova Delhi|Jaipur|2
+Quale architetto progettò la Reggia di Caserta?|Luigi Vanvitelli|Andrea Palladio|Filippo Brunelleschi|Francesco Borromini|2
+Chi ha scritto "Il sentiero dei nidi di ragno"?|Italo Calvino|Primo Levi|Cesare Pavese|Alberto Moravia|2
+Chi ha scritto "Una vita" e "Senilità"?|Italo Svevo|Luigi Pirandello|Giovanni Verga|Gabriele D'Annunzio|2
+Chi ha scritto la novella "Rosso Malpelo"?|Giovanni Verga|Giovanni Pascoli|Giacomo Leopardi|Italo Svevo|1
+Chi ha scritto il romanzo "La luna e i falò"?|Cesare Pavese|Elio Vittorini|Beppe Fenoglio|Dino Buzzati|3
+Chi ha scritto "Il giardino dei Finzi-Contini"?|Giorgio Bassani|Alberto Moravia|Umberto Eco|Leonardo Sciascia|3
+Chi ha scritto "Il giorno della civetta"?|Leonardo Sciascia|Andrea Camilleri|Luigi Pirandello|Giuseppe Tomasi di Lampedusa|2
+Chi ha scritto il romanzo "Jane Eyre"?|Charlotte Brontë|Emily Brontë|Jane Austen|Virginia Woolf|2
+Chi ha scritto "Il conte di Montecristo"?|Alexandre Dumas padre|Victor Hugo|Jules Verne|Honoré de Balzac|1
+Chi ha scritto il romanzo "Fahrenheit 451"?|Ray Bradbury|George Orwell|Isaac Asimov|Aldous Huxley|2
+Come si chiama il protagonista del romanzo "1984"?|Winston Smith|John Watson|Jay Gatsby|David Copperfield|2
+Come si chiama il capitano del Nautilus in "Ventimila leghe sotto i mari"?|Nemo|Achab|Hook|Silver|1
+In quale città è ambientata gran parte del romanzo "Delitto e castigo"?|San Pietroburgo|Mosca|Kiev|Varsavia|3
 `,
 };
