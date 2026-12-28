@@ -17,8 +17,7 @@ const FICHE_INIZIALI = 1000; // fiche di ogni giocatore a inizio tavolo (blackja
 const VOTO_FINE_MS = 30000; // quanto dura la votazione per terminare la partita
 const ESECUZIONE_MS = 7000; // quanto dura l'esecuzione pubblica (67): il tavolo si ferma per tutti
 const ESECUZIONE_ATTESA_MS = 12000; // tra un'esecuzione e l'altra, per non bloccare il tavolo di continuo
-const { eSessantasette, eEnricoPapi } = require('./esecuzione');
-const PAPI_MS = 6600; // quanto dura il video di Enrico Papi (chi scrive "enrico papi" in chat): il tavolo si ferma per tutti
+const { eSessantasette } = require('./esecuzione');
 const { censura } = require('./censura'); // viagano/viaganò in chat diventa ******** // "67", "sessantasette", "sessanta sette"
 const NOMI_BOT = ['Ada', 'Alan', 'Grace', 'Linus', 'Tim', 'Margaret', 'Dennis', 'Barbara'];
 
@@ -163,7 +162,7 @@ function invia(s) {
       inPausa: inPausa(s),
       ricaricaConsigliata: !!(s.partita && s.partita.ficheDi && !g.bot && s.partita.ficheDi(posto) <= 0 && !(s.partita.ficheInGioco && s.partita.ficheInGioco(posto) > 0)),
       votoFine: s.votoFine ? { tipo: s.votoFine.tipo, da: s.votoFine.da, si: s.votoFine.si, no: s.votoFine.no, servono: s.votoFine.servono, votanti: s.votoFine.votanti, resta: Math.max(0, s.votoFine.scade - Date.now()) } : null,
-      esecuzione: inEsecuzione(s) ? s.esecuzioneFino - Date.now() : 0, esecuzioneTipo: inEsecuzione(s) ? s.esecuzioneTipo || 'vulcano' : null,
+      esecuzione: inEsecuzione(s) ? s.esecuzioneFino - Date.now() : 0,
       sfida: s.sfida && s.sfida.gioco === s.gioco ? { data: s.sfida.data, prova: !!s.sfida.prova } : null,
       torneo: tornei.vistaTorneo(s), serata: tornei.vistaSerata(s),
       partita: s.partita ? vistaLeggera(s, g.socketId, s.partita.vista(posto)) : null,
@@ -232,7 +231,7 @@ function inviaSpettatori(s) {
       spettatori: [...s.spettatori.values()].map((x) => x.nome),
       torneo: tornei.vistaTorneo(s), serata: tornei.vistaSerata(s),
       inPausa: inPausa(s), ricaricaConsigliata: false, votoFine: null,
-      esecuzione: inEsecuzione(s) ? s.esecuzioneFino - Date.now() : 0, esecuzioneTipo: inEsecuzione(s) ? s.esecuzioneTipo || 'vulcano' : null,
+      esecuzione: inEsecuzione(s) ? s.esecuzioneFino - Date.now() : 0,
       partita: s.partita ? vistaLeggera(s, sid, s.partita.vista(posto)) : null,
       chat: s.chat.filter((m) => !m.per || m.per.includes(posto)).slice(-40),
     });
@@ -555,26 +554,8 @@ function esecuzione(s, posto) {
   }
   s.esecuzioneFino = ora + ESECUZIONE_MS;
   messaggioSistema(s, `🌋 ESECUZIONE PUBBLICA: ${g.nome} ha detto la parola proibita ed è stato gettato nel vulcano`);
-  s.esecuzioneTipo = 'vulcano';
   io.to(s.codice).emit('esecuzione', { posto, nome: g.nome, durata: ESECUZIONE_MS });
   aggiorna(s); // ferma timer, computer e giochi in tempo reale (impostaPausa)
-}
-
-// ENRICO PAPI: chi scrive "enrico papi" in chat fa partire il video per tutto il tavolo (come il 67, il gioco si ferma)
-function videoPapi(s, posto) {
-  const g = s.posti[posto];
-  if (!g) return;
-  const ora = Date.now();
-  if (s.esecuzioneFino && ora < s.esecuzioneFino + ESECUZIONE_ATTESA_MS) {
-    messaggioSistema(s, `🚗 Enrico Papi sta ancora comprando auto… ${g.nome}, riprova tra poco`);
-    return invia(s);
-  }
-  s.esecuzioneFino = ora + PAPI_MS;
-  s.esecuzioneTipo = 'papi';
-  s.papiChiusi = new Set(); // chi ha già chiuso il video con la ✕: quando l'hanno chiuso tutti, il gioco riparte
-  messaggioSistema(s, `🚗 ${g.nome} ha chiamato Enrico Papi`);
-  io.to(s.codice).emit('papi', { nome: g.nome, durata: PAPI_MS });
-  aggiorna(s);
 }
 
 // VOTAZIONI: "Termina" (pulsante in alto) o "!restart" (comando in chat). Votano le persone al tavolo (i computer
@@ -905,16 +886,6 @@ io.on('connection', (socket) => {
       ultimaEsecuzioneGlobale = ora;
       for (const [sid, y] of presenze) y.socket.emit('esecuzione', { nome: chi, sonoIo: sid === socket.id, durata: ESECUZIONE_MS, globale: true });
       pubblicaGlobale({ nome: '🌋', testo: `${chi} ha pronunciato il numero proibito ed è stato gettato nel vulcano`, sistema: true });
-      return;
-    }
-    // "enrico papi" nella chat globale: il video parte per tutto il sito
-    if (eEnricoPapi(grezzo) && spento) socket.emit('avvisoPrivato', avvisoBlocco());
-    else if (eEnricoPapi(grezzo)) {
-      const ora = Date.now();
-      if (ora - ultimaEsecuzioneGlobale < ESECUZIONE_ATTESA_MS) return;
-      ultimaEsecuzioneGlobale = ora;
-      for (const [, y] of presenze) y.socket.emit('papi', { nome: chi, durata: PAPI_MS, globale: true });
-      pubblicaGlobale({ nome: '🚗', testo: `${chi} ha chiamato Enrico Papi`, sistema: true });
       return;
     }
     const t = censura(grezzo);
@@ -1376,7 +1347,6 @@ io.on('connection', (socket) => {
     }
     // con i comandi spenti il 67 resta un messaggio normale (senza animazione)
     if (eSessantasette(testo)) { if (spento) socket.emit('avvisoPrivato', avvisoBlocco()); else { esecuzione(s, i); return; } }
-    if (eEnricoPapi(testo)) { if (spento) socket.emit('avvisoPrivato', avvisoBlocco()); else { videoPapi(s, i); return; } }
     testo = censura(testo);
     // giochi che leggono la chat (es. Disegna e indovina: le parole indovinate non si mostrano a tutti)
     // (r.nascondi: il messaggio non si mostra; r.privato: avviso solo a chi l'ha scritto; r.cambiato: la partita è cambiata)
@@ -1410,17 +1380,6 @@ io.on('connection', (socket) => {
   });
 
   // Boss Key: il giocatore è sulla pagina delle dispense (o è tornato)
-  // ENRICO PAPI: la ✕ chiude il video per chi la preme; quando l'hanno chiuso tutte le persone che lo stanno vedendo
-  // (non i computer, non chi è sulle dispense o scollegato) il gioco riparte subito, senza aspettare la fine
-  socket.on('papiChiuso', () => {
-    const s = stanza;
-    const i = mioPosto();
-    if (!s || i === -1 || s.esecuzioneTipo !== 'papi' || !inEsecuzione(s) || !s.papiChiusi) return;
-    s.papiChiusi.add(i);
-    const guardano = s.posti.map((g, j) => (g && !g.bot && presente(g) && !g.nascosto ? j : -1)).filter((j) => j >= 0);
-    if (guardano.every((j) => s.papiChiusi.has(j))) { s.esecuzioneFino = Date.now(); s.papiChiusi = null; aggiorna(s); }
-  });
-
   socket.on('boss', (attivo) => {
     const s = stanza;
     const i = mioPosto();
