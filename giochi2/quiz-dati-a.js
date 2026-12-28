@@ -208,5 +208,30 @@ In quale continente si trova il deserto del Gobi?|Asia|Africa|America|Oceania|2
 Qual è la catena montuosa più lunga del mondo sulla terraferma?|Le Ande|Le Montagne Rocciose|L'Himalaya|Gli Urali|2
 Quale grande fiume attraversa Torino?|Il Po|L'Adige|Il Tanaro|Il Ticino|2
 Quale lago è diviso tra Italia e Svizzera insieme al lago Maggiore?|Il lago di Lugano|Il lago di Como|Il lago d'Iseo|Il lago di Garda|3
+Qual è la capitale della Grecia?|Atene|Salonicco|Sparta|Patrasso|1
+Qual è la capitale dell'Austria?|Vienna|Salisburgo|Graz|Innsbruck|1
+Qual è la capitale della Svezia?|Stoccolma|Göteborg|Malmö|Uppsala|1
+Qual è la capitale dell'Irlanda?|Dublino|Cork|Galway|Belfast|1
+Qual è la capitale di Cuba?|L'Avana|Santiago di Cuba|Santo Domingo|Kingston|1
+Qual è la capitale del Perù?|Lima|Cusco|Arequipa|Quito|1
+Qual è la capitale della Croazia?|Zagabria|Spalato|Dubrovnik|Lubiana|2
+Qual è la capitale della Slovacchia?|Bratislava|Lubiana|Praga|Košice|2
+Qual è la capitale del Vietnam?|Hanoi|Ho Chi Minh|Da Nang|Bangkok|2
+Qual è la capitale della Mongolia?|Ulan Bator|Astana|Pechino|Ulan-Ude|2
+Qual è la capitale del Kenya?|Nairobi|Mombasa|Kampala|Dodoma|2
+Qual è il capoluogo dell'Umbria?|Perugia|Terni|Assisi|Orvieto|1
+Qual è il capoluogo delle Marche?|Ancona|Pesaro|Macerata|Ascoli Piceno|2
+Qual è il capoluogo del Friuli-Venezia Giulia?|Trieste|Udine|Gorizia|Pordenone|2
+Qual è il capoluogo dell'Abruzzo?|L'Aquila|Pescara|Chieti|Teramo|2
+In quale regione si trova l'isola d'Elba?|Toscana|Lazio|Liguria|Sardegna|1
+Quale fiume attraversa Verona?|L'Adige|Il Po|Il Brenta|Il Mincio|2
+Quale fiume attraversa Praga?|La Moldava|L'Elba|Il Danubio|L'Oder|2
+Quale fiume attraversa Baghdad?|Il Tigri|L'Eufrate|Il Giordano|L'Indo|3
+Quale stretto separa la Russia dall'Alaska?|Lo stretto di Bering|Lo stretto di Magellano|Lo stretto di Hormuz|Lo stretto di Malacca|2
+Quale stretto collega il mar Egeo al mar di Marmara?|I Dardanelli|Il Bosforo|Lo stretto di Gibilterra|Lo stretto di Otranto|3
+In quale paese si trova il Kilimangiaro?|Tanzania|Kenya|Uganda|Etiopia|2
+In quale paese si trova il complesso di templi di Angkor Wat?|Cambogia|Thailandia|Vietnam|Laos|2
+Quale lago si trova al confine tra Perù e Bolivia?|Il lago Titicaca|Il lago Poopó|Il lago di Maracaibo|Il lago Nicaragua|2
+Quale Stato è completamente circondato dal Sudafrica?|Il Lesotho|L'Eswatini|Il Botswana|Lo Zimbabwe|3
 `,
 };
