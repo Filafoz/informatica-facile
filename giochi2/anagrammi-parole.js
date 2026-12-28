@@ -72,4 +72,10 @@ module.exports = [
   'vento', 'verde', 'verdura', 'verme', 'vespa', 'vestito', 'vetro', 'viaggio', 'viale', 'vigna', 'viola', 'violino',
   'virgola', 'visita', 'vitello', 'vittoria', 'volpe', 'volto', 'vulcano', 'vuoto', 'zaino', 'zampa', 'zampogna',
   'zanzara', 'zattera', 'zebra', 'zenzero', 'zoccolo', 'zolla', 'zucca', 'zucchero', 'zucchina', 'zuppa',
+  'abete', 'acciuga', 'aceto', 'acino', 'acquario', 'acrobata', 'aglio', 'agnello', 'albume', 'anatra',
+  'anguilla', 'aquila', 'aragosta', 'aratro', 'argilla', 'asparago', 'avorio', 'baffo', 'bavaglio', 'berretto',
+  'briciola', 'brocca', 'burrone', 'calzino', 'cammello', 'canarino', 'cannella', 'carrello', 'cerniera', 'cigno',
+  'fagiano', 'feroce', 'fienile', 'focaccia', 'garofano', 'geloso', 'gentile', 'insetto', 'latta', 'lattuga',
+  'lombrico', 'mattone', 'nastrino', 'pallido', 'pastello', 'pigro', 'pineta', 'pisello', 'pollice', 'porpora',
+  'righello', 'rotondo', 'ruvido', 'sciarpa', 'sereno', 'teiera', 'tenero', 'umile', 'vivace', 'zaffiro',
 ];
