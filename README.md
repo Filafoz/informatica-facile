@@ -155,20 +155,11 @@ Poi apri http://localhost:3000. Per provare con più giocatori apri il sito in d
 
 ## Aggiornare il sito su Render
 
-Il sito che hai già su Render si aggiorna da solo quando cambi i file su GitHub.
+Il sito si aggiorna da solo: quando una pull request viene unita in `main`, Render lo ridistribuisce in un paio di minuti. Non serve caricare file a mano. Se non parte, su Render premi **Manual Deploy → Deploy latest commit**.
 
-1. Apri il repository su GitHub (`chry137/briscola-online`).
-2. Cancella i vecchi file: entra in ogni cartella e file e usa il cestino, oppure crea un repository nuovo e collegalo a Render come la prima volta.
-3. Premi **Add file → Upload files** e carica **il contenuto** della cartella `informatica-facile`. Non caricare `node_modules`.
-   **Attenzione: GitHub accetta al massimo 100 file per volta** trascinandoli nella pagina, e i file in più li scarta senza dirlo. Il progetto ora ha più di 100 file, quindi caricalo in due volte, con due commit:
-   - prima volta: la cartella `giochi` e tutti i file sciolti (`server.js`, `package.json`, `package-lock.json`, `README.md`, `verifica.js`, `elenco-file.txt`, `esecuzione.js`, `censura.js`, `fantasia.js`) → **Commit changes**;
-   - seconda volta: le cartelle `public` e `test` → **Commit changes**.
-   In alternativa usa GitHub Desktop o `git push`, che non hanno questo limite.
-4. Dopo l'ultimo commit Render ridistribuisce il sito da solo in un paio di minuti. Se non parte, su Render premi **Manual Deploy → Deploy latest commit**.
+Le impostazioni su Render: Build `npm install`, Start `npm start`.
 
-Le impostazioni su Render restano uguali: Build `npm install`, Start `npm start`.
-
-`npm start` controlla prima che ci siano tutti i file del progetto (`verifica.js`, con l'elenco in `elenco-file.txt`). Se ne manca qualcuno, nel log di Render compare l'elenco dei file mancanti: basta caricarli e rifare il deploy. Se aggiungi o togli file, aggiorna l'elenco con `node verifica.js --aggiorna` (`npm test` ti avvisa se te ne dimentichi).
+`npm start` controlla prima che ci siano tutti i file del progetto (`verifica.js`, con l'elenco in `elenco-file.txt`). Se ne manca qualcuno, nel log di Render compare l'elenco dei file mancanti: basta aggiungerli con una nuova pull request. Se aggiungi o togli file, aggiorna l'elenco con `node verifica.js --aggiorna` (`npm test` ti avvisa se te ne dimentichi).
 
 Ricorda che col piano gratuito il sito si addormenta dopo 15 minuti senza visite e al primo accesso ci mette circa un minuto a svegliarsi.
 
