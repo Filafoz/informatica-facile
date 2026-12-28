@@ -1,3 +1,5 @@
+LICENSE
+LICENZE-TERZI.md
 README.md
 admin.js
 archivio.js
