@@ -693,4 +693,35 @@ module.exports = `
 1853|Le navi del commodoro Perry arrivano in Giappone|s
 1868|La restaurazione Meiji in Giappone|s
 1884|Si apre la conferenza di Berlino sulla spartizione dell'Africa|s
+1896|Henri Becquerel scopre la radioattività naturale|i
+1897|Joseph John Thomson scopre l'elettrone|i
+1900|Max Planck introduce l'ipotesi dei quanti di energia|i
+1909|Louis Blériot attraversa la Manica in aeroplano|i
+1911|Ernest Rutherford propone il modello nucleare dell'atomo|i
+1913|Niels Bohr presenta il suo modello atomico|i
+1922|Viene somministrata per la prima volta insulina a un paziente diabetico|i
+1932|Carl Anderson scopre il positrone|i
+1935|James Chadwick riceve il Nobel per la scoperta del neutrone|i
+1948|Claude Shannon pubblica la sua teoria matematica della comunicazione|i
+1954|Viene eseguito il primo trapianto di rene riuscito tra gemelli identici|i
+1959|La sonda Luna 3 fotografa per la prima volta la faccia nascosta della Luna|i
+1962|Viene lanciato il satellite per telecomunicazioni Telstar 1|i
+1966|La sonda Luna 9 compie il primo allunaggio morbido|i
+1968|Gli astronauti dell'Apollo 8 entrano in orbita attorno alla Luna|i
+1976|La sonda Viking 1 atterra su Marte|i
+1979|La sonda Voyager 1 scopre vulcani attivi su Io|i
+1986|La sonda Voyager 2 sorvola Urano|i
+1989|La sonda Voyager 2 sorvola Nettuno|i
+1991|Linus Torvalds annuncia lo sviluppo di Linux|i
+1995|Viene annunciata la scoperta del pianeta extrasolare 51 Pegasi b|i
+1997|Il rover Sojourner esplora la superficie di Marte|i
+2005|La sonda Huygens atterra su Titano|i
+2008|Viene fatto circolare il primo fascio di protoni nel Large Hadron Collider|i
+2012|Il rover Curiosity atterra su Marte|i
+2015|La sonda New Horizons sorvola Plutone|i
+2016|La sonda Juno entra in orbita attorno a Giove|i
+2019|La sonda Chang'e 4 atterra sulla faccia nascosta della Luna|i
+2021|Ingenuity compie il primo volo motorizzato e controllato su Marte|i
+2022|La missione DART modifica l'orbita dell'asteroide Dimorphos|i
+
 `;
