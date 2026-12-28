@@ -101,6 +101,31 @@ Quale pianeta ruota "coricato su un fianco"?|Urano|Nettuno|Saturno|Venere|3
 Su quale pianeta si trova il Monte Olimpo, il vulcano più alto del Sistema solare?|Marte|Venere|Giove|La Luna|3
 Che cosa studia la meteorologia?|Il tempo atmosferico|Le meteore e le stelle cadenti|I metalli|I fossili|1
 Quale organo del corpo umano filtra il sangue producendo l'urina?|I reni|Il fegato|La milza|La vescica|1
+Qual è il simbolo chimico del rame?|Cu|Ra|Rm|Co|2
+Quale elemento chimico ha numero atomico 1?|L'idrogeno|L'elio|L'ossigeno|Il carbonio|2
+Da quali elementi è formato il cloruro di sodio, il sale da cucina?|Cloro e sodio|Cloro e potassio|Zolfo e sodio|Calcio e ossigeno|1
+Come si chiama il passaggio diretto dallo stato solido a quello gassoso?|Sublimazione|Evaporazione|Fusione|Condensazione|2
+Quale pigmento dà il colore verde alle foglie?|La clorofilla|Il carotene|La melanina|L'emoglobina|1
+Qual è l'unità di misura della frequenza?|L'hertz|Il decibel|Il newton|Il pascal|2
+Quale di queste particelle ha carica elettrica negativa?|L'elettrone|Il protone|Il neutrone|Il fotone|1
+Quanti cromosomi ha, di norma, una cellula della pelle umana?|46|23|48|44|2
+Quanti cuori ha un polpo?|3|1|2|4|2
+In quale parte del corpo si trova l'osso chiamato staffa?|Nell'orecchio|Nel piede|Nella mano|Nel ginocchio|3
+In quale articolazione si trova la rotula?|Nel ginocchio|Nel gomito|Nella spalla|Nella caviglia|1
+Qual è il muscolo principale della respirazione?|Il diaframma|Il bicipite|Il deltoide|Il quadricipite|2
+Quale parte della pianta assorbe di solito l'acqua dal terreno?|Le radici|I fiori|I frutti|I semi|1
+Come si chiama il cucciolo della pecora?|L'agnello|Il capretto|Il vitello|Il puledro|1
+In quale animale si trasforma un girino quando cresce?|In una rana|In una lucertola|In un pesce|In una tartaruga|1
+Come si chiama la scienza che studia gli uccelli?|L'ornitologia|L'entomologia|L'ittiologia|L'erpetologia|2
+Come si chiama la scienza che studia i fossili?|La paleontologia|L'astronomia|La sismologia|La botanica|1
+Come si chiamano le rocce nate dal raffreddamento del magma?|Magmatiche|Sedimentarie|Metamorfiche|Calcaree|2
+Qual è la causa principale delle maree?|L'attrazione della Luna|Il vento|I terremoti|Il sale nell'acqua|1
+Qual è la causa principale dell'alternarsi delle stagioni?|L'inclinazione dell'asse terrestre|La distanza dal Sole|L'attrazione della Luna|Le macchie solari|2
+Quale corpo celeste copre il Sole durante un'eclissi solare?|La Luna|Venere|Mercurio|Marte|1
+La mancanza di quale vitamina causa lo scorbuto?|La vitamina C|La vitamina A|La vitamina D|La vitamina K|2
+Dove non può propagarsi il suono?|Nel vuoto|Nell'acqua|Nell'aria|Nel ferro|2
+A quanti gradi corrisponde, circa, lo zero assoluto?|-273 °C|-100 °C|-173 °C|-373 °C|3
+Quale parte della cellula animale produce gran parte della sua energia?|Il mitocondrio|Il ribosoma|Il lisosoma|La membrana|3
 `,
   arte: `
 Chi ha dipinto la Gioconda?|Leonardo da Vinci|Raffaello|Michelangelo|Tiziano|1
