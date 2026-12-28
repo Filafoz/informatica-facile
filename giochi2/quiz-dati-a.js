@@ -220,8 +220,6 @@ Qual è la capitale del Vietnam?|Hanoi|Ho Chi Minh|Da Nang|Bangkok|2
 Qual è la capitale della Mongolia?|Ulan Bator|Astana|Pechino|Ulan-Ude|2
 Qual è la capitale del Kenya?|Nairobi|Mombasa|Kampala|Dodoma|2
 Qual è il capoluogo dell'Umbria?|Perugia|Terni|Assisi|Orvieto|1
-Qual è il capoluogo delle Marche?|Ancona|Pesaro|Macerata|Ascoli Piceno|2
-Qual è il capoluogo del Friuli-Venezia Giulia?|Trieste|Udine|Gorizia|Pordenone|2
 Qual è il capoluogo dell'Abruzzo?|L'Aquila|Pescara|Chieti|Teramo|2
 In quale regione si trova l'isola d'Elba?|Toscana|Lazio|Liguria|Sardegna|1
 Quale fiume attraversa Verona?|L'Adige|Il Po|Il Brenta|Il Mincio|2
