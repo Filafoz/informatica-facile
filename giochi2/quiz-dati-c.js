@@ -2,6 +2,31 @@
 // Una domanda per riga: domanda | risposta giusta | tre risposte sbagliate | difficoltà (1 facile, 2 media, 3 difficile)
 module.exports = {
   sport: `
+Quanti punti vale un tiro libero realizzato nel basket?|1|2|3|4|1
+Quanti giocatori per squadra scendono in campo nel beach volley?|2|3|4|6|1
+In quale sport si utilizza un disco chiamato puck?|Hockey su ghiaccio|Pallamano|Cricket|Pallanuoto|1
+Come si chiama il luogo in cui si svolge un incontro di pugilato?|Ring|Tatami|Velodromo|Pedana|1
+Quale sport si pratica cavalcando le onde con una tavola?|Surf|Canottaggio|Scherma|Pattinaggio|1
+Di quale nazionalità era Diego Armando Maradona?|Argentina|Brasiliana|Spagnola|Uruguaiana|1
+In quale sport è diventato famoso Roger Federer?|Tennis|Golf|Basket|Sci alpino|1
+Quale colore ha il cartellino che indica un'espulsione nel calcio?|Rosso|Giallo|Verde|Blu|1
+Quante prove compongono il decathlon?|10|8|12|7|1
+Come si chiama l'oggetto che gli atleti si passano nella staffetta di atletica?|Testimone|Volano|Giavellotto|Disco|1
+Quanti metri dista il dischetto del rigore dalla linea di porta nel calcio?|11|9|10|12|2
+Quanti punti vale una meta nel rugby a 15?|5|3|6|7|2
+Quanti giocatori ha in acqua una squadra di pallanuoto a inizio partita, portiere compreso?|7|6|8|9|2
+Quanti tornei compongono il Grande Slam di tennis?|4|3|5|6|2
+In quale città si disputarono i primi Giochi olimpici moderni del 1896?|Atene|Parigi|Roma|Londra|2
+Quale nazionale vinse il primo Mondiale di calcio maschile nel 1930?|Uruguay|Argentina|Brasile|Italia|2
+In quale disciplina dell'atletica si utilizza la tecnica Fosbury?|Salto in alto|Salto in lungo|Salto triplo|Lancio del disco|2
+Come si chiama la pista dedicata al ciclismo su pista?|Velodromo|Ippodromo|Autodromo|Cinodromo|2
+Quanti birilli si utilizzano nel bowling tradizionale a inizio frame?|10|8|9|12|1
+Quale sport fu inventato da James Naismith nel 1891?|Pallacanestro|Pallavolo|Pallamano|Rugby|3
+Quale città ospitò i primi Giochi olimpici invernali nel 1924?|Chamonix|Innsbruck|Oslo|Cortina d'Ampezzo|3
+Quale atleta vinse quattro medaglie d'oro alle Olimpiadi di Berlino del 1936 nell'atletica leggera?|Jesse Owens|Carl Lewis|Emil Zátopek|Paavo Nurmi|3
+Quale nazionale vinse il primo Campionato europeo di calcio maschile nel 1960?|Unione Sovietica|Jugoslavia|Francia|Spagna|3
+Quanto pesa il peso utilizzato nel getto del peso maschile senior?|7,26 kg|6 kg|8 kg|5 kg|3
+Chi vinse il primo campionato mondiale di Formula 1 nel 1950?|Giuseppe Farina|Juan Manuel Fangio|Alberto Ascari|Jim Clark|3
 Quanti giocatori ha in campo una squadra di calcio?|11|10|9|12|1
 Quanti giocatori ha in campo una squadra di pallavolo?|6|5|7|9|1
 Quanti giocatori ha in campo una squadra di basket?|5|6|7|4|1
