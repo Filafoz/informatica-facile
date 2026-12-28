@@ -375,4 +375,64 @@ bicchiere|Ci si beve
 forchetta|Ha i rebbi
 coltello|Serve per tagliare
 cucchiaio|Serve per il brodo
+cervo|Sul capo del maschio crescono palchi ramificati
+cinghiale|Parente selvatico del maiale
+cammello|Attraversa il deserto con due gobbe
+dromedario|Ha una gobba sola
+ippopotamo|Grosso animale africano che ama stare a mollo
+rinoceronte|Porta il corno sul muso
+canguro|Salta e tiene il piccolo nel marsupio
+koala|Marsupiale ghiotto di foglie di eucalipto
+panda|Bianco e nero, mangia tanto bambu
+foca|Nuota con le pinne e riposa sul ghiaccio
+tricheco|Ha due lunghe zanne e i baffi
+pipistrello|Mammifero che sa volare
+castoro|Costruisce dighe nei corsi d'acqua
+cicogna|Nelle favole porta i neonati
+gabbiano|Vola sul mare e frequenta i porti
+piccione|Abituale ospite delle piazze
+pavone|Fa la ruota con la coda
+struzzo|Il più grande uccello vivente
+coccinella|Piccolo insetto rosso a puntini neri
+libellula|Insetto con quattro ali che vola sugli stagni
+cicala|Frinisce nelle giornate afose
+ostrica|Nel suo guscio può nascere una perla
+albicocca|Frutto arancione con il nocciolo
+kiwi|Buccia pelosa e polpa verde
+ananas|Frutto tropicale con il ciuffo
+mandarino|Agrume piccolo e facile da sbucciare
+zucchina|Ortaggio verde e allungato
+melanzana|Ortaggio della parmigiana
+peperone|Può essere rosso, giallo o verde
+carciofo|Si pulisce togliendo le foglie dure
+fungo|Ha il gambo e il cappello
+salame|Insaccato che si taglia a fette
+yogurt|Latte fermentato in vasetto
+cuscino|Ci si appoggia la testa per dormire
+coperta|Tiene caldo nel letto
+frigorifero|Conserva i cibi al fresco
+lavatrice|Fa il bucato
+ombrello|Ripara dalla pioggia
+cappello|Si porta in testa
+sciarpa|Si avvolge intorno al collo
+guanto|Veste la mano
+scarpa|Si allaccia e protegge il piede
+calzino|Si infila prima della scarpa
+camicia|Ha colletto e bottoni
+cintura|Tiene su i pantaloni
+valigia|Si riempie prima di partire
+bussola|Il suo ago indica il nord
+candela|Ha uno stoppino da accendere
+martello|Batte sui chiodi
+forbici|Hanno due lame e due anelli
+ago|Ha la cruna
+barbiere|Accorcia barba e capelli
+fornaio|Sforna pagnotte
+giardiniere|Cura piante e aiuole
+meccanico|Ripara le auto in officina
+farmacia|Ci si comprano le medicine
+biblioteca|Ci si prendono libri in prestito
+ginocchio|Articolazione a metà della gamba
+gomito|Articolazione del braccio
+faro|Con la sua luce guida le navi
 `;
