@@ -169,6 +169,31 @@ Come si chiama il cane investigatore che ha paura di tutto, amico di Shaggy?|Sco
 Come si chiama il programma tv di Piero Angela dedicato alla scienza?|Quark|Ulisse|Voyager|Geo|1
 Chi ha presentato per tanti anni "Domenica in" e moltissimi Festival di Sanremo?|Pippo Baudo|Mike Bongiorno|Corrado|Fabrizio Frizzi|1
 Come si chiama la celebre frase con cui Mike Bongiorno salutava il pubblico?|Allegria!|Buonasera a tutti!|Ciao ciao!|Evviva!|1
+Chi ha diretto il film "Titanic" del 1997?|James Cameron|Steven Spielberg|Christopher Nolan|Ridley Scott|1
+Quale attore interpreta Jack Sparrow nei film dei "Pirati dei Caraibi"?|Johnny Depp|Orlando Bloom|Brad Pitt|Tom Cruise|1
+Come si chiama il leone protagonista del film Disney "Il re leone"?|Simba|Mufasa|Scar|Timon|1
+Quale attore interpreta Forrest Gump nell'omonimo film del 1994?|Tom Hanks|Robin Williams|Jim Carrey|Harrison Ford|1
+Chi ha diretto il film "Jurassic Park" del 1993?|Steven Spielberg|James Cameron|George Lucas|Tim Burton|2
+Come si chiama il pianeta abitato dai Na'vi nel film "Avatar"?|Pandora|Tatooine|Krypton|Arrakis|2
+Quale attore interpreta Neo nella trilogia originale di "Matrix"?|Keanu Reeves|Matt Damon|Christian Bale|Will Smith|2
+Chi ha diretto il film "Pulp Fiction"?|Quentin Tarantino|Martin Scorsese|David Fincher|Francis Ford Coppola|2
+Chi ha composto la colonna sonora originale del film "Il buono, il brutto, il cattivo"?|Ennio Morricone|Nino Rota|John Williams|Hans Zimmer|3
+Quale gruppo musicale aveva Freddie Mercury come cantante principale?|Queen|The Beatles|Pink Floyd|U2|1
+In quale città inglese si formarono i Beatles?|Liverpool|Londra|Manchester|Birmingham|2
+Quale cantante pubblicò l'album "Thriller" nel 1982?|Michael Jackson|Prince|Elvis Presley|David Bowie|1
+Quante corde ha normalmente una chitarra classica?|6|4|5|8|1
+Quale compositore ha scritto "Le quattro stagioni"?|Antonio Vivaldi|Wolfgang Amadeus Mozart|Ludwig van Beethoven|Johann Sebastian Bach|2
+Quale gruppo musicale pubblicò l'album "The Dark Side of the Moon"?|Pink Floyd|Led Zeppelin|The Rolling Stones|The Doors|2
+Chi ha composto l'opera lirica "La traviata"?|Giuseppe Verdi|Giacomo Puccini|Gioachino Rossini|Vincenzo Bellini|3
+Quale strumento musicale suonava principalmente Louis Armstrong durante la sua carriera matura?|Tromba|Violino|Pianoforte|Flauto|2
+In quale città immaginaria vive la famiglia Simpson?|Springfield|South Park|Quahog|Gotham|1
+Come si chiama la spugna gialla protagonista del cartone ambientato a Bikini Bottom?|SpongeBob|Patrick|Squiddi|Plankton|1
+Quale materia insegna Walter White all'inizio della serie "Breaking Bad"?|Chimica|Fisica|Matematica|Biologia|2
+In quale città è ambientata principalmente la serie televisiva "Friends"?|New York|Boston|Chicago|Los Angeles|1
+Come si chiama il bar frequentato dai protagonisti della serie "Friends"?|Central Perk|MacLaren's|Monk's Café|Cheers|2
+Come si chiama la cittadina immaginaria dell'Indiana in cui inizia "Stranger Things"?|Hawkins|Riverdale|Sunnydale|Smallville|2
+Quale attore interpreta il dottor Gregory House nella serie "Dr. House"?|Hugh Laurie|Bryan Cranston|Hugh Jackman|Benedict Cumberbatch|3
+Come si chiama l'azienda di carta nella versione statunitense di "The Office"?|Dunder Mifflin|Wayne Enterprises|Stark Industries|Umbrella Corporation|3
 `,
   sport: `
 Quanti punti vale una meta nel rugby?|5|3|7|2|2
