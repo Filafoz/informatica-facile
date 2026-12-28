@@ -87,6 +87,14 @@ const PAROLE = {
       'cappello', 'berretto', 'sciarpa', 'guanti', 'paraorecchie', 'cravatta', 'papillon', 'cintura', 'bretelle', 'foulard',
       'anello', 'collana', 'braccialetto', 'orecchini', 'spilla', 'cerchietto', 'fermaglio', 'bandana', 'marsupio', 'borsetta'],
   },
+    fiabe: {
+    nome: 'Fiabe e fantasia',
+    parole: ['drago', 'fata', 'orco', 'gigante', 'gnomo', 'elfo', 'unicorno', 'sirena', 'folletto', 'fenice',
+      're', 'regina', 'principe', 'principessa', 'cavaliere', 'matrigna', 'giullare', 'genio', 'nano', 'burattino',
+      'corona', 'trono', 'scettro', 'spada', 'scudo', 'armatura', 'torre', 'ponte levatoio', 'fossato', 'regno',
+      'pozione', 'bacchetta magica', 'tappeto volante', 'sfera di cristallo', 'calderone', 'lampada magica', 'specchio parlante', 'scopa volante', 'mantello invisibile', 'scarpetta di cristallo',
+      'mela avvelenata', 'foresta incantata', 'tesoro', 'forziere', 'incantesimo', 'maledizione', 'desiderio', 'mezzanotte', 'labirinto', 'arciere'],
+  },
 };
 
 module.exports = { PAROLE };
