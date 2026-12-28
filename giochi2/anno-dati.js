@@ -486,6 +486,36 @@ module.exports = `
 1927|Si corre la prima Mille Miglia|p
 1923|Si corre la prima 24 Ore di Le Mans|p
 1929|Comincia il primo campionato di Serie A a girone unico|p
+1949|Fausto Coppi vince per la prima volta Giro d'Italia e Tour de France nello stesso anno|p
+1952|Emil Zátopek vince tre ori alle Olimpiadi di Helsinki|p
+1954|La Germania Ovest vince il suo primo Mondiale di calcio|p
+1956|Il Real Madrid vince la prima Coppa dei Campioni|p
+1962|Il Brasile vince il suo secondo Mondiale di calcio in Cile|p
+1964|Cassius Clay batte Sonny Liston e diventa campione mondiale dei pesi massimi|p
+1968|Bob Beamon stabilisce il record mondiale di salto in lungo con 8,90 metri|p
+1972|Mark Spitz vince sette ori alle Olimpiadi di Monaco|p
+1973|Billie Jean King batte Bobby Riggs nella Battaglia dei sessi|p
+1974|Muhammad Ali batte George Foreman a Kinshasa|p
+1980|La squadra americana di hockey su ghiaccio batte l'Unione Sovietica nel Miracolo sul ghiaccio|p
+1987|La Nuova Zelanda vince la prima Coppa del Mondo di rugby|p
+1988|Steffi Graf conquista il Golden Slam nel tennis|p
+1991|Michael Jordan vince il suo primo titolo NBA con i Chicago Bulls|p
+1992|La Danimarca vince l'Europeo di calcio|p
+1995|Il Sudafrica vince la sua prima Coppa del Mondo di rugby|p
+1999|Il Manchester United vince la Champions League rimontando il Bayern Monaco nei minuti di recupero|p
+2000|Cathy Freeman vince i 400 metri alle Olimpiadi di Sydney|p
+2002|Steven Bradbury vince l'oro olimpico nello short track dopo la caduta degli avversari in finale|p
+2004|Stefano Baldini vince la maratona olimpica di Atene|p
+2008|Federica Pellegrini vince l'oro olimpico nei 200 metri stile libero a Pechino|p
+2010|Francesca Schiavone vince il Roland Garros|p
+2012|Andy Murray vince il suo primo torneo del Grande Slam agli US Open|p
+2014|Vincenzo Nibali vince il Tour de France|p
+2015|Flavia Pennetta batte Roberta Vinci nella finale degli US Open|p
+2016|Gregorio Paltrinieri vince l'oro olimpico nei 1500 metri stile libero a Rio|p
+2019|Tiger Woods vince il suo quinto Masters di Augusta|p
+2021|Gianmarco Tamberi e Mutaz Barshim condividono l'oro olimpico nel salto in alto a Tokyo|p
+2023|L'Italia torna a vincere la Coppa Davis dopo 47 anni|p
+2024|L'Italia conquista il suo primo oro olimpico nella pallavolo femminile a Parigi|p
 1265|La nascita di Dante Alighieri a Firenze|c
 1472|La prima edizione a stampa della "Divina Commedia", a Foligno|c
 1452|La nascita di Leonardo da Vinci|c
