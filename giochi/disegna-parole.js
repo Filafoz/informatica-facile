@@ -57,6 +57,13 @@ const CATEGORIE = {
     'snowboard', 'surf', 'pattini', 'tennis', 'golf', 'boxe', 'karate', 'tuffo', 'arrampicata', 'corda per saltare', 'yo yo', 'trottola',
     'puzzle', 'burattino',
   ] },
+    scuola: { nome: 'Scuola e informatica', parole: [
+    'gomma da cancellare', 'temperamatite', 'righello', 'squadra', 'compasso', 'goniometro', 'astuccio', 'evidenziatore', 'pennarello',
+    'pastelli', 'gessetto', 'colla', 'graffetta', 'puntina', 'spillatrice', 'nastro adesivo', 'diario', 'dizionario', 'pagella', 'banco',
+    'cattedra', 'maestra', 'bidello', 'calcolatrice', 'abaco', 'provetta', 'grembiule', 'tavolozza', 'flauto', 'diploma',
+    'scuolabus', 'mouse', 'monitor', 'stampante', 'scanner', 'computer portatile', 'tablet', 'chiavetta usb', 'cavo', 'presa elettrica',
+    'webcam', 'joystick', 'microchip', 'cursore', 'antenna', 'proiettore', 'emoji', 'codice a barre', 'floppy disk', 'altoparlante',
+  ] },
   altro: { nome: 'Altro', parole: [
     'bandiera', 'busta', 'francobollo', 'soldi', 'salvadanaio', 'calendario', 'clessidra', 'microscopio', 'telescopio', 'ancora', 'catena',
     'ragnatela', 'impronta', 'nuvola parlante', 'cuore spezzato', 'mostro', 'alieno', 'ufo', 'bomba', 'trofeo', 'lavagna', 'torre',
