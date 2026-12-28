@@ -13,7 +13,6 @@ Quale colore ha il cartellino che indica un'espulsione nel calcio?|Rosso|Giallo|
 Quante prove compongono il decathlon?|10|8|12|7|1
 Come si chiama l'oggetto che gli atleti si passano nella staffetta di atletica?|Testimone|Volano|Giavellotto|Disco|1
 Quanti metri dista il dischetto del rigore dalla linea di porta nel calcio?|11|9|10|12|2
-Quanti punti vale una meta nel rugby a 15?|5|3|6|7|2
 Quanti giocatori ha in acqua una squadra di pallanuoto a inizio partita, portiere compreso?|7|6|8|9|2
 Quanti tornei compongono il Grande Slam di tennis?|4|3|5|6|2
 In quale città si disputarono i primi Giochi olimpici moderni del 1896?|Atene|Parigi|Roma|Londra|2
